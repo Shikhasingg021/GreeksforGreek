@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Shikhasingg021/GreeksforGreek/tree/master/0014-longest-common-prefix) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Shikhasingg021/GreeksforGreek/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0268-missing-number](https://github.com/Shikhasingg021/GreeksforGreek/tree/master/0268-missing-number) |
 | [0496-next-greater-element-i](https://github.com/Shikhasingg021/GreeksforGreek/tree/master/0496-next-greater-element-i) |
 | [0867-transpose-matrix](https://github.com/Shikhasingg021/GreeksforGreek/tree/master/0867-transpose-matrix) |
@@ -197,4 +198,8 @@
 | [1907-count-salary-categories](https://github.com/Shikhasingg021/GreeksforGreek/tree/master/1907-count-salary-categories) |
 | [1934-confirmation-rate](https://github.com/Shikhasingg021/GreeksforGreek/tree/master/1934-confirmation-rate) |
 | [1978-employees-whose-manager-left-the-company](https://github.com/Shikhasingg021/GreeksforGreek/tree/master/1978-employees-whose-manager-left-the-company) |
+## Two Pointers
+|  |
+| ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Shikhasingg021/GreeksforGreek/tree/master/0026-remove-duplicates-from-sorted-array) |
 <!---LeetCode Topics End-->
