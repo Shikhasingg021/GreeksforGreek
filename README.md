@@ -6,6 +6,7 @@
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Shikhasingg021/GreeksforGreek/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Shikhasingg021/GreeksforGreek/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0039-combination-sum](https://github.com/Shikhasingg021/GreeksforGreek/tree/master/0039-combination-sum) |
 | [0268-missing-number](https://github.com/Shikhasingg021/GreeksforGreek/tree/master/0268-missing-number) |
 | [0496-next-greater-element-i](https://github.com/Shikhasingg021/GreeksforGreek/tree/master/0496-next-greater-element-i) |
 | [0867-transpose-matrix](https://github.com/Shikhasingg021/GreeksforGreek/tree/master/0867-transpose-matrix) |
@@ -205,4 +206,8 @@
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Shikhasingg021/GreeksforGreek/tree/master/0026-remove-duplicates-from-sorted-array) |
+## Backtracking
+|  |
+| ------- |
+| [0039-combination-sum](https://github.com/Shikhasingg021/GreeksforGreek/tree/master/0039-combination-sum) |
 <!---LeetCode Topics End-->
