@@ -7,6 +7,7 @@
 | [0014-longest-common-prefix](https://github.com/Shikhasingg021/GreeksforGreek/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Shikhasingg021/GreeksforGreek/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0039-combination-sum](https://github.com/Shikhasingg021/GreeksforGreek/tree/master/0039-combination-sum) |
+| [0045-jump-game-ii](https://github.com/Shikhasingg021/GreeksforGreek/tree/master/0045-jump-game-ii) |
 | [0268-missing-number](https://github.com/Shikhasingg021/GreeksforGreek/tree/master/0268-missing-number) |
 | [0496-next-greater-element-i](https://github.com/Shikhasingg021/GreeksforGreek/tree/master/0496-next-greater-element-i) |
 | [0867-transpose-matrix](https://github.com/Shikhasingg021/GreeksforGreek/tree/master/0867-transpose-matrix) |
@@ -46,6 +47,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/Shikhasingg021/GreeksforGreek/tree/master/0045-jump-game-ii) |
 | [0316-remove-duplicate-letters](https://github.com/Shikhasingg021/GreeksforGreek/tree/master/0316-remove-duplicate-letters) |
 | [0409-longest-palindrome](https://github.com/Shikhasingg021/GreeksforGreek/tree/master/0409-longest-palindrome) |
 ## Math
@@ -212,4 +214,8 @@
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/Shikhasingg021/GreeksforGreek/tree/master/0039-combination-sum) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0045-jump-game-ii](https://github.com/Shikhasingg021/GreeksforGreek/tree/master/0045-jump-game-ii) |
 <!---LeetCode Topics End-->
