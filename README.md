@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Shikhasingg021/GreeksforGreek/tree/master/0014-longest-common-prefix) |
+| [0015-3sum](https://github.com/Shikhasingg021/GreeksforGreek/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Shikhasingg021/GreeksforGreek/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0039-combination-sum](https://github.com/Shikhasingg021/GreeksforGreek/tree/master/0039-combination-sum) |
 | [0045-jump-game-ii](https://github.com/Shikhasingg021/GreeksforGreek/tree/master/0045-jump-game-ii) |
@@ -75,6 +76,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Shikhasingg021/GreeksforGreek/tree/master/0015-3sum) |
 | [0268-missing-number](https://github.com/Shikhasingg021/GreeksforGreek/tree/master/0268-missing-number) |
 | [0912-sort-an-array](https://github.com/Shikhasingg021/GreeksforGreek/tree/master/0912-sort-an-array) |
 ## Divide and Conquer
@@ -208,6 +210,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Shikhasingg021/GreeksforGreek/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Shikhasingg021/GreeksforGreek/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Shikhasingg021/GreeksforGreek/tree/master/0026-remove-duplicates-from-sorted-array) |
 ## Backtracking
